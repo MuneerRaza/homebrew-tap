@@ -8,7 +8,7 @@ cask "mono" do
   homepage "https://github.com/MuneerRaza/homebrew-tap/releases"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Mono.app"
 
